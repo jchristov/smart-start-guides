@@ -6,16 +6,7 @@
     <atom:link href="https://jchristov.github.io/smart-start-guides/feed-de.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
     <description>Praxisnahe, hochwertig gestaltete A4-PDF-Guides für Umzug, Leben und Städtereisen in 11 europäischen Städten. Kostenlose 10-Seiten-Vorschau für jeden Guide.</description>
-    <lastBuildDate>Wed, 25 Nov 2026 22:09:10 GMT</lastBuildDate>
-    <item>
-      <title>Ein neues Kapitel in Sofia – Expat-Guide — Free 10-Page PDF</title>
-      <link>https://jchristov.github.io/smart-start-guides/de/sofia-expat/?utm_source=pinterest&amp;utm_medium=rss&amp;utm_campaign=sofia-expat-de</link>
-      <guid isPermaLink="false">https://jchristov.github.io/smart-start-guides/de/sofia-expat/#w2968</guid>
-      <pubDate>Wed, 25 Nov 2026 22:09:15 GMT</pubDate>
-      <description>Ein praktischer Leitfaden für Neuankömmlinge in Sofia (60 pages, Oktober 2026). Free 10-page starter PDF available.</description>
-      <enclosure url="https://jchristov.github.io/smart-start-guides/covers/sofia-expat-de-full.jpg" type="image/jpeg" length="24000"/>
-      <media:content url="https://jchristov.github.io/smart-start-guides/covers/sofia-expat-de-full.jpg" medium="image" type="image/jpeg"/>
-    </item>
+    <lastBuildDate>Mon, 30 Nov 2026 20:55:41 GMT</lastBuildDate>
     <item>
       <title>Sofia entdecken – Reiseführer — Free 10-Page PDF</title>
       <link>https://jchristov.github.io/smart-start-guides/de/sofia-travel/?utm_source=pinterest&amp;utm_medium=rss&amp;utm_campaign=sofia-travel-de</link>
@@ -204,6 +195,15 @@
       <description>Ein praktischer Reiseführer für Besucher Londons (73 pages, Oktober 2026). Free 10-page starter PDF available.</description>
       <enclosure url="https://jchristov.github.io/smart-start-guides/covers/london-travel-de-full.jpg" type="image/jpeg" length="24000"/>
       <media:content url="https://jchristov.github.io/smart-start-guides/covers/london-travel-de-full.jpg" medium="image" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Ein neues Kapitel in Sofia – Expat-Guide — Free 10-Page PDF</title>
+      <link>https://jchristov.github.io/smart-start-guides/de/sofia-expat/?utm_source=pinterest&amp;utm_medium=rss&amp;utm_campaign=sofia-expat-de</link>
+      <guid isPermaLink="false">https://jchristov.github.io/smart-start-guides/de/sofia-expat/#w2968</guid>
+      <pubDate>Mon, 30 Nov 2026 20:55:41 GMT</pubDate>
+      <description>Ein praktischer Leitfaden für Neuankömmlinge in Sofia (60 pages, Oktober 2026). Free 10-page starter PDF available.</description>
+      <enclosure url="https://jchristov.github.io/smart-start-guides/covers/sofia-expat-de-full.jpg" type="image/jpeg" length="24000"/>
+      <media:content url="https://jchristov.github.io/smart-start-guides/covers/sofia-expat-de-full.jpg" medium="image" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
