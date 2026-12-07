@@ -6,16 +6,7 @@
     <atom:link href="https://jchristov.github.io/smart-start-guides/feed-de.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
     <description>Praxisnahe, hochwertig gestaltete A4-PDF-Guides für Umzug, Leben und Städtereisen in 11 europäischen Städten. Kostenlose 10-Seiten-Vorschau für jeden Guide.</description>
-    <lastBuildDate>Wed, 02 Dec 2026 20:02:46 GMT</lastBuildDate>
-    <item>
-      <title>Sofia entdecken – Reiseführer — Free 10-Page PDF</title>
-      <link>https://jchristov.github.io/smart-start-guides/de/sofia-travel/?utm_source=pinterest&amp;utm_medium=rss&amp;utm_campaign=sofia-travel-de</link>
-      <guid isPermaLink="false">https://jchristov.github.io/smart-start-guides/de/sofia-travel/#w2969</guid>
-      <pubDate>Wed, 02 Dec 2026 20:02:49 GMT</pubDate>
-      <description>Ein praktischer Reiseführer für Besucher Sofias (67 pages, Oktober 2026). Free 10-page starter PDF available.</description>
-      <enclosure url="https://jchristov.github.io/smart-start-guides/covers/sofia-travel-de-full.jpg" type="image/jpeg" length="24000"/>
-      <media:content url="https://jchristov.github.io/smart-start-guides/covers/sofia-travel-de-full.jpg" medium="image" type="image/jpeg"/>
-    </item>
+    <lastBuildDate>Mon, 07 Dec 2026 21:30:24 GMT</lastBuildDate>
     <item>
       <title>Ein neues Kapitel in Wien – Expat-Guide — Free 10-Page PDF</title>
       <link>https://jchristov.github.io/smart-start-guides/de/vienna-expat/?utm_source=pinterest&amp;utm_medium=rss&amp;utm_campaign=vienna-expat-de</link>
@@ -204,6 +195,15 @@
       <description>Ein praktischer Leitfaden für Neuankömmlinge in Sofia (60 pages, Oktober 2026). Free 10-page starter PDF available.</description>
       <enclosure url="https://jchristov.github.io/smart-start-guides/covers/sofia-expat-de-full.jpg" type="image/jpeg" length="24000"/>
       <media:content url="https://jchristov.github.io/smart-start-guides/covers/sofia-expat-de-full.jpg" medium="image" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Sofia entdecken – Reiseführer — Free 10-Page PDF</title>
+      <link>https://jchristov.github.io/smart-start-guides/de/sofia-travel/?utm_source=pinterest&amp;utm_medium=rss&amp;utm_campaign=sofia-travel-de</link>
+      <guid isPermaLink="false">https://jchristov.github.io/smart-start-guides/de/sofia-travel/#w2969</guid>
+      <pubDate>Mon, 07 Dec 2026 21:30:24 GMT</pubDate>
+      <description>Ein praktischer Reiseführer für Besucher Sofias (67 pages, Oktober 2026). Free 10-page starter PDF available.</description>
+      <enclosure url="https://jchristov.github.io/smart-start-guides/covers/sofia-travel-de-full.jpg" type="image/jpeg" length="24000"/>
+      <media:content url="https://jchristov.github.io/smart-start-guides/covers/sofia-travel-de-full.jpg" medium="image" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
