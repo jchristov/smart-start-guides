@@ -6,16 +6,7 @@
     <atom:link href="https://jchristov.github.io/smart-start-guides/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
     <description>Practical, beautifully designed A4 PDF guides for moving to, living in and exploring 11 European cities. Free 10-page teaser for every guide in EN, DE, PL and BG.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 21:30:24 GMT</lastBuildDate>
-    <item>
-      <title>Nowy rozdział w Rzymie – Przewodnik dla przyjezdnych — Free 10-Page PDF</title>
-      <link>https://jchristov.github.io/smart-start-guides/pl/rome-expat/?utm_source=pinterest&amp;utm_medium=rss&amp;utm_campaign=rome-expat-pl</link>
-      <guid isPermaLink="false">https://jchristov.github.io/smart-start-guides/pl/rome-expat/</guid>
-      <pubDate>Tue, 01 Dec 2026 20:02:49 GMT</pubDate>
-      <description>Praktyczny przewodnik dla osób przyjeżdżających do Rzymu (62 pages, Październik 2026). Free 10-page starter PDF available.</description>
-      <enclosure url="https://jchristov.github.io/smart-start-guides/covers/rome-expat-pl-full.jpg" type="image/jpeg" length="24000"/>
-      <media:content url="https://jchristov.github.io/smart-start-guides/covers/rome-expat-pl-full.jpg" medium="image" type="image/jpeg"/>
-    </item>
+    <lastBuildDate>Tue, 15 Dec 2026 04:39:47 GMT</lastBuildDate>
     <item>
       <title>Нова глава в Рим – Наръчник за новодошли — Free 10-Page PDF</title>
       <link>https://jchristov.github.io/smart-start-guides/bg/rome-expat/?utm_source=pinterest&amp;utm_medium=rss&amp;utm_campaign=rome-expat-bg</link>
@@ -798,6 +789,15 @@
       <description>Ein praktischer Leitfaden für Neuankömmlinge in Rom (62 pages, Oktober 2026). Free 10-page starter PDF available.</description>
       <enclosure url="https://jchristov.github.io/smart-start-guides/covers/rome-expat-de-full.jpg" type="image/jpeg" length="24000"/>
       <media:content url="https://jchristov.github.io/smart-start-guides/covers/rome-expat-de-full.jpg" medium="image" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Nowy rozdział w Rzymie – Przewodnik dla przyjezdnych — Free 10-Page PDF</title>
+      <link>https://jchristov.github.io/smart-start-guides/pl/rome-expat/?utm_source=pinterest&amp;utm_medium=rss&amp;utm_campaign=rome-expat-pl</link>
+      <guid isPermaLink="false">https://jchristov.github.io/smart-start-guides/pl/rome-expat/</guid>
+      <pubDate>Tue, 15 Dec 2026 04:39:47 GMT</pubDate>
+      <description>Praktyczny przewodnik dla osób przyjeżdżających do Rzymu (62 pages, Październik 2026). Free 10-page starter PDF available.</description>
+      <enclosure url="https://jchristov.github.io/smart-start-guides/covers/rome-expat-pl-full.jpg" type="image/jpeg" length="24000"/>
+      <media:content url="https://jchristov.github.io/smart-start-guides/covers/rome-expat-pl-full.jpg" medium="image" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
