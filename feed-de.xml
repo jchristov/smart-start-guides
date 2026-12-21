@@ -6,16 +6,7 @@
     <atom:link href="https://jchristov.github.io/smart-start-guides/feed-de.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
     <description>Praxisnahe, hochwertig gestaltete A4-PDF-Guides für Umzug, Leben und Städtereisen in 11 europäischen Städten. Kostenlose 10-Seiten-Vorschau für jeden Guide.</description>
-    <lastBuildDate>Tue, 15 Dec 2026 04:39:47 GMT</lastBuildDate>
-    <item>
-      <title>Wien entdecken – Reiseführer — Free 10-Page PDF</title>
-      <link>https://jchristov.github.io/smart-start-guides/de/vienna-travel/?utm_source=pinterest&amp;utm_medium=rss&amp;utm_campaign=vienna-travel-de</link>
-      <guid isPermaLink="false">https://jchristov.github.io/smart-start-guides/de/vienna-travel/</guid>
-      <pubDate>Mon, 30 Nov 2026 20:02:49 GMT</pubDate>
-      <description>Ein praktischer Reiseführer für Besucher Wiens (72 pages, Oktober 2026). Free 10-page starter PDF available.</description>
-      <enclosure url="https://jchristov.github.io/smart-start-guides/covers/vienna-travel-de-full.jpg" type="image/jpeg" length="24000"/>
-      <media:content url="https://jchristov.github.io/smart-start-guides/covers/vienna-travel-de-full.jpg" medium="image" type="image/jpeg"/>
-    </item>
+    <lastBuildDate>Mon, 21 Dec 2026 17:40:36 GMT</lastBuildDate>
     <item>
       <title>Ein neues Kapitel in Barcelona – Expat-Guide — Free 10-Page PDF</title>
       <link>https://jchristov.github.io/smart-start-guides/de/barcelona-expat/?utm_source=pinterest&amp;utm_medium=rss&amp;utm_campaign=barcelona-expat-de</link>
@@ -204,6 +195,15 @@
       <description>Ein praktischer Leitfaden für Neuankömmlinge in Wien (59 pages, September 2026). Free 10-page starter PDF available.</description>
       <enclosure url="https://jchristov.github.io/smart-start-guides/covers/vienna-expat-de-full.jpg" type="image/jpeg" length="24000"/>
       <media:content url="https://jchristov.github.io/smart-start-guides/covers/vienna-expat-de-full.jpg" medium="image" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Wien entdecken – Reiseführer — Free 10-Page PDF</title>
+      <link>https://jchristov.github.io/smart-start-guides/de/vienna-travel/?utm_source=pinterest&amp;utm_medium=rss&amp;utm_campaign=vienna-travel-de</link>
+      <guid isPermaLink="false">https://jchristov.github.io/smart-start-guides/de/vienna-travel/</guid>
+      <pubDate>Mon, 21 Dec 2026 17:40:36 GMT</pubDate>
+      <description>Ein praktischer Reiseführer für Besucher Wiens (72 pages, Oktober 2026). Free 10-page starter PDF available.</description>
+      <enclosure url="https://jchristov.github.io/smart-start-guides/covers/vienna-travel-de-full.jpg" type="image/jpeg" length="24000"/>
+      <media:content url="https://jchristov.github.io/smart-start-guides/covers/vienna-travel-de-full.jpg" medium="image" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
